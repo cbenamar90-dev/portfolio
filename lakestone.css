@@ -1,0 +1,126 @@
+/* Importation de polices élégantes et dramatiques depuis Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Montserrat:wght@300;400;600&display=swap');
+
+/* Réinitialisation et style général de la page */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #080808; /* Noir très profond */
+    background-image: radial-gradient(circle at top, #1f0505 0%, #080808 60%); /* Léger halo rouge sombre en haut */
+    color: #f5f5f5; /* Écriture blanche douce pour ne pas fatiguer les yeux */
+    font-family: 'Montserrat', sans-serif;
+    line-height: 1.6;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+    padding: 40px 20px;
+}
+
+/* Titre principal "Lakestone" */
+h1 {
+    font-family: 'Cinzel', serif; /* Police style couverture de livre */
+    font-size: 4rem;
+    letter-spacing: 6px;
+    text-transform: uppercase;
+    color: #ffffff;
+    text-shadow: 0 0 15px rgba(217, 4, 41, 0.5); /* Lueur rouge subtile */
+    margin-bottom: 10px;
+    transition: all 0.4s ease;
+    cursor: default;
+}
+
+/* Effet rouge au survol du titre */
+h1:hover {
+    color: #d90429; /* Rouge sang */
+    text-shadow: 0 0 25px rgba(217, 4, 41, 0.9);
+    transform: scale(1.02);
+}
+
+/* Sous-titre "La Dark Romance a l'état pur" */
+p {
+    font-size: 1.1rem;
+    font-style: italic;
+    color: #cccccc;
+    letter-spacing: 2px;
+    margin-bottom: 30px;
+    transition: color 0.3s ease;
+}
+
+p:hover {
+    color: #d90429;
+}
+
+/* Menu de navigation ("Livre", "Personnage") */
+nav {
+    margin-bottom: 40px;
+    padding: 15px 40px;
+    border-top: 1px solid #2a0808;
+    border-bottom: 1px solid #2a0808;
+    display: flex;
+    gap: 40px;
+}
+
+a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 1.1rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    position: relative;
+    transition: all 0.3s ease;
+}
+
+/* Effet rouge et soulignement animé au survol des liens */
+a:hover {
+    color: #d90429;
+    text-shadow: 0 0 10px rgba(217, 4, 41, 0.7);
+}
+
+a::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: -5px;
+    left: 0;
+    background-color: #d90429;
+    transition: width 0.3s ease;
+}
+
+a:hover::after {
+    width: 100%;
+}
+
+/* Conteneur pour aligner et structurer tes deux images côte à côte */
+.galerie {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    flex-wrap: wrap; /* S'adapte automatiquement sur téléphone */
+    max-width: 1100px;
+}
+
+/* Style des images */
+img {
+    height: 480px; /* Même hauteur pour les deux images pour un rendu propre */
+    width: auto;
+    object-fit: cover;
+    border-radius: 8px;
+    border: 1px solid #2b2b2b;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.9);
+    transition: all 0.4s ease;
+}
+
+/* Effet au survol des images : bordure rouge et léger zoom */
+img:hover {
+    border-color: #d90429;
+    box-shadow: 0 10px 35px rgba(217, 4, 41, 0.45);
+    transform: translateY(-8px) scale(1.02);
+}

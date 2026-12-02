@@ -1,0 +1,81 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Montserrat:wght@300;400;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #080808;
+    background-image: radial-gradient(circle at top, #1f0505 0%, #080808 65%);
+    color: #ffffff;
+    font-family: 'Montserrat', sans-serif;
+    min-height: 100vh;
+    padding: 40px 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Conteneur principal des deux illustrations */
+.illustrations-container {
+    width: 100%;
+    max-width: 1150px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    flex-wrap: wrap;
+    margin-bottom: 35px;
+}
+
+/* Style des illustrations */
+img {
+    height: 500px;
+    width: auto;
+    max-width: 100%;
+    object-fit: cover;
+    border-radius: 8px;
+    border: 1px solid #2b2b2b;
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.9);
+    transition: all 0.4s ease;
+}
+
+img:hover {
+    border-color: #d90429;
+    box-shadow: 0 12px 38px rgba(217, 4, 41, 0.45);
+    transform: translateY(-8px) scale(1.02);
+}
+
+/* Zone du bas pour le lien "retour" */
+.bottom-bar {
+    width: 100%;
+    max-width: 1150px;
+    display: flex;
+    justify-content: flex-start;
+}
+
+a {
+    color: #ffffff;
+    text-decoration: none;
+    font-family: 'Cinzel', serif;
+    font-size: 1.1rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    padding: 8px 16px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 4px;
+    transition: all 0.3s ease;
+    margin: 100px;
+}
+
+a:hover {
+    color: #d90429;
+    border-color: #d90429;
+    background-color: rgba(217, 4, 41, 0.08);
+    text-shadow: 0 0 12px rgba(217, 4, 41, 0.75);
+    transform: translateX(-4px);
+}
